@@ -1,0 +1,11 @@
+{
+  "name": "razy-link-in-bio-builder",
+  "version": "1.0.0",
+  "description": "Build a link-in-bio page with live phone preview and download it as one standalone HTML file. Runs in the browser.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "npx --yes serve . -l 4173"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAZY Link-in-Bio Builder</title><meta name="description" content="Build a link-in-bio page with live preview and download one standalone HTML file.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><h1>Link-in-Bio <em>Builder</em></h1><p class="sub">One page for all your links — portfolio, Instagram, WhatsApp, YouTube. Live phone preview, then download a single HTML file you can host anywhere. Nothing is uploaded.</p></header>
+<main>
+<section class="card"><h2>Your profile</h2>
+<label for="name">Display name</label><input id="name" placeholder="Rishi Singh">
+<label for="handle">Handle</label><input id="handle" placeholder="itsmerishisingh">
+<label for="bio">Short bio</label><textarea id="bio" placeholder="Full Stack Developer building RAZY — websites, apps &amp; UI/UX."></textarea>
+<label for="theme">Theme</label><select id="theme"><option value="paper">Warm paper</option><option value="ink">Deep ink</option><option value="vermilion">Vermilion</option></select>
+<label>Links</label><div id="links"></div>
+<button class="secondary small" id="add" type="button">+ Add link</button>
+<label>Completeness <span id="score"></span></label><div class="meter"><i id="bar"></i></div><p class="muted" id="missing"></p>
+<div class="actions"><button id="download" type="button">Download HTML</button><button class="secondary" id="copy" type="button">Copy HTML</button><button class="secondary" id="sample" type="button">Load sample</button></div>
+<p class="muted" id="status" role="status"></p></section>
+<section class="card"><h2>Live preview</h2><div class="phone" id="preview"></div></section>
+</main><footer>Built by Rishi Singh, building <strong>RAZY</strong> · <a href="https://www.razy.dpdns.org">www.razy.dpdns.org</a> · Your data stays in your browser (local auto-save).</footer>
+<script src="src/logic.js"></script><script src="src/app.js"></script></body></html>
